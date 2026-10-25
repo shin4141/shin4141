@@ -1,10 +1,10 @@
 # Verified Merge Portfolio
 
-This is the canonical detailed ledger for Shin's 47 direct upstream merges across 41 independent public repositories.
+This is the canonical detailed ledger for Shin's 48 direct upstream merges across 42 independent public repositories.
 
-This ledger covers direct upstream PR merges only. OpenSSL #32685 remains `Closed`; its maintainer-committed adoption in `master` and same-repair OpenSSL 4.1 cherry-pick are tracked separately in the [profile README](README.md#openssl-adoption-beyond-a-direct-pr-merge) and are not included in or added twice to the 47-merge count.
+This ledger covers direct upstream PR merges only. OpenSSL #32685 remains `Closed`; its maintainer-committed adoption in `master` and same-repair OpenSSL 4.1 cherry-pick are tracked separately in the [profile README](README.md#openssl-adoption-beyond-a-direct-pr-merge) and are not included in or added twice to the 48-merge count.
 
-Verified against GitHub `author:shin4141 is:merged` on 2026-10-16 JST, excluding Shin-owned repositories. Forward-only update on 2026-10-22 JST: the fresh `merged:>=2026-10-16` search found [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679), merged on 2026-10-19 UTC into a previously uncounted upstream repository. This adds one direct merge and one repository; the earlier 46/40 ledger is preserved. Each direct contribution is counted once; multiple PRs in the same upstream repository share one repository count.
+Verified against GitHub `author:shin4141 is:merged` on 2026-10-16 JST, excluding Shin-owned repositories. Forward-only update on 2026-10-22 JST: the fresh `merged:>=2026-10-16` search found [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679), merged on 2026-10-19 UTC into a previously uncounted upstream repository. This adds one direct merge and one repository; the earlier 46/40 ledger is preserved. Each direct contribution is counted once; multiple PRs in the same upstream repository share one repository count. Forward-only update on 2026-10-25 JST: [Faker #4145](https://github.com/faker-js/faker/pull/4145), merged on 2026-10-24 UTC, adds one direct contribution in the previously uncounted `faker-js/faker` repository, bringing the ledger to 48/42.
 
 These are public OSS contributions, not client engagements or evidence of paid commercial conversion.
 
@@ -12,7 +12,7 @@ These are public OSS contributions, not client engagements or evidence of paid c
 
 ## Boundary coverage
 
-![STATE / TRANSITION ×9](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-9-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×9](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-9-cf222e?style=flat-square&labelColor=cf222e)
+![STATE / TRANSITION ×9](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-9-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×10](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-10-cf222e?style=flat-square&labelColor=cf222e)
 
 ## STATE / TRANSITION ×9
 
@@ -78,7 +78,9 @@ These are public OSS contributions, not client engagements or evidence of paid c
 
 - [Wingfoil #839](https://github.com/wingfoil-io/wingfoil/pull/839) — partial non-blocking FIX/TCP writes; maintainer confirmed the diagnosis and repair before merge → **MERGED**
 
-## NUMERIC / REPRESENTATION ×9
+## NUMERIC / REPRESENTATION ×10
+
+- [Faker / faker-js #4145](https://github.com/faker-js/faker/pull/4145) — floor the scaled distributor result before adding the integer lower bound so generation does not round past the inclusive upper bound; `number.float()` with `multipleOf` shares this integer path → **MERGED** on 2026-10-24 UTC.
 
 - [Panasonic Connect / Teams hook #188](https://github.com/PanasonicConnect/notify-teams-workflows-webhook/pull/188) — notification text is escaped as JSON string content and substituted in one pass, preserving quotes, backslashes, line breaks, repeated placeholders, and literal `$&` text in Adaptive Cards → **MERGED**
 - [PowerGridModel / power-grid-model #1547](https://github.com/PowerGridModel/power-grid-model/pull/1547) — short-circuit voltage scaling now applies the matching `1/c` source-admittance factor consistently to matrix assembly and source-current output while leaving power-flow and state-estimation behavior unchanged; three review threads were addressed before the patch was merged → **MERGED**
