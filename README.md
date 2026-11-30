@@ -1,10 +1,10 @@
-<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 48 direct upstream merges across 42 independent public repositories." width="1200"></picture></a></p>
+<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 49 direct upstream merges across 43 independent public repositories." width="1200"></picture></a></p>
 
 # I fix critical software failures before they become costly incidents.
 
 False success, payment-state inconsistencies, authorization boundaries, workflow replay, and recovery failures. I reproduce a bounded failure, make a focused repair, and verify the result with regression tests.
 
-**Public evidence:** [48 direct upstream PR merges across 42 independent public repositories](MERGE_PORTFOLIO.md). OpenSSL's maintainer-committed adoption is shown separately; these OSS results are not client engagements or measured avoided incidents.
+**Public evidence:** [49 direct upstream PR merges across 43 independent public repositories](MERGE_PORTFOLIO.md). OpenSSL's maintainer-committed adoption is shown separately; these OSS results are not client engagements or measured avoided incidents.
 
 **Focused paid investigations and repairs:** [Email the issue link or a minimal, non-sensitive reproduction](mailto:siriusa.paper@gmail.com). Please do not send credentials, confidential logs, or customer data in an initial inquiry. Before work starts, we agree on requester identity, authority over the target, scope, timing, payment, and responsibility. Availability, including for time-sensitive cases, is confirmed case by case.
 
@@ -14,7 +14,7 @@ This order is an editorial hypothesis about commercial clarity, not a measured r
 
 1. **[Microsoft Power Platform](https://github.com/microsoft/terraform-provider-power-platform/pull/1254) — success must match the requested remote state.** An HTTP 409 could leave the requested setting unchanged while the provider reported success. The merged repair checks the remote state, retries within the existing bound, and reports non-convergence.
 2. **[BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679) — preserve Lightning payment evidence.** When a lookup returns no result for a payout with a saved payment proof, the merged repair keeps the payout in progress and retains its payment hash for a later check. This does not claim a real payment was made or guarantee settlement.
-3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685) — fail cleanly on recursive seed-source initialization.** The scoped repair addresses stack exhaustion and was [committed by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). It is **maintainer-adopted**, not one of the 48 direct PR merges. [Repair evidence and consultation scope](https://shin4141.github.io/critical-repair/openssl/).
+3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685) — fail cleanly on recursive seed-source initialization.** The scoped repair addresses stack exhaustion and was [committed by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). It is **maintainer-adopted**, not one of the 49 direct PR merges. [Repair evidence and consultation scope](https://shin4141.github.io/critical-repair/openssl/).
 4. **[NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator/pull/3028) — detect workloads during driver upgrades.** The merged repair includes GPU and MIG resources declared by native sidecars in the GPU-pod decision, while preserving ordinary init-container behavior.
 5. **[Vercel Workflow](https://github.com/vercel/workflow/pull/3575) — keep step state and replay history together.** The merged repair commits step creation and its event atomically, while still allowing old partial-write orphans to be drained.
 
@@ -45,13 +45,13 @@ The links below document accepted public contributions. Organization names ident
 <a href="https://github.com/UniversalRobots/Universal_Robots_Client_Library/pull/588"><img src="./assets/org-universal-robots.svg" width="134" alt="Universal Robots — Universal Robots Client Library. MERGED PR #588 in UniversalRobots/Universal_Robots_Client_Library."></a>
 </p>
 
-<p><a id="openssl-adoption-beyond-a-direct-pr-merge"></a><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER ADOPTED; commit aeeca5a. Excluded from the 48 direct merges."></a></p>
+<p><a id="openssl-adoption-beyond-a-direct-pr-merge"></a><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER ADOPTED; commit aeeca5a. Excluded from the 49 direct merges."></a></p>
 
 OpenSSL: maintainer-committed adoption, separate from the direct merge count.
 
 I repair software boundary failures where systems report the wrong state, retain the wrong authority, or cannot recover cleanly after failure.
 
-**[48 direct upstream merges across 42 independent public repositories](MERGE_PORTFOLIO.md)**
+**[49 direct upstream merges across 43 independent public repositories](MERGE_PORTFOLIO.md)**
 
 ## Independent DeFi investigation evidence
 
@@ -115,6 +115,7 @@ Typical failures I work on:
 
 - **[Panasonic Connect / Teams hook](https://github.com/PanasonicConnect/notify-teams-workflows-webhook/pull/188)** — Adaptive Card JSON preserves quotes, backslashes, line breaks, and literal replacement symbols in notification text through escaped, one-pass placeholder substitution.
 - **[Mercedes-Benz / odxtools](https://github.com/mercedes-benz/odxtools/pull/532)** — length-prefixed diagnostic strings mixed UTF-8 byte counts with a different configured encoding → the merged fix uses one encoding consistently for the prefix and payload.
+- **[Apache Jena #4314](https://github.com/apache/jena/pull/4314)** — SPARQL string comparisons now follow Unicode code point order instead of UTF-16 code unit order; the merged repair is [credited to @shin4141 in Apache Jena 6.3.0 CHANGES](https://github.com/apache/jena/blob/main/CHANGES.txt#L67-L69), with the release dated 2026-11-22.
 - **[Apple / Swift OpenAPI Generator](https://github.com/apple/swift-openapi-generator/pull/939)** — duplicate generated schema names crashed generation → the merged fix emits a deterministic error.
 
 </details>
@@ -135,7 +136,6 @@ Typical failures I work on:
 <details>
 <summary><strong>OPEN — pending contributions, not merged</strong></summary>
 
-- [Apache / Jena #4314](https://github.com/apache/jena/pull/4314) — **OPEN**
 - [Django / Cookie messages #22085](https://github.com/django/django/pull/22085) — **OPEN**
 - [Adobe / Magento / Magento 2 #41430](https://github.com/magento/magento2/pull/41430) — **OPEN**
 - [Siemens / Industrial Experience #2862](https://github.com/siemens/ix/pull/2862) — **OPEN**
