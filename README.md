@@ -1,10 +1,10 @@
-<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 49 direct upstream merges across 43 independent public repositories." width="1200"></picture></a></p>
+<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 49 publicly verifiable upstream accepted repairs across 43 public repositories." width="1200"></picture></a></p>
 
 # I fix critical software failures before they become costly incidents.
 
 False success, payment-state inconsistencies, authorization boundaries, workflow replay, and recovery failures. I reproduce a bounded failure, make a focused repair, and verify the result with regression tests.
 
-**Public evidence:** [49 direct upstream PR merges across 43 independent public repositories](MERGE_PORTFOLIO.md). OpenSSL's maintainer-committed adoption is shown separately; these OSS results are not client engagements or measured avoided incidents.
+**Public evidence:** [49 publicly verifiable upstream accepted repairs across 43 public repositories](MERGE_PORTFOLIO.md): 48 GitHub-recorded merged PRs across 42 repositories, plus one OpenSSL repair integrated into `master` by maintainers in a 43rd repository. These OSS results are not client engagements or measured avoided incidents.
 
 **Focused paid investigations and repairs:** [Email the issue link or a minimal, non-sensitive reproduction](mailto:siriusa.paper@gmail.com). Please do not send credentials, confidential logs, or customer data in an initial inquiry. Before work starts, we agree on requester identity, authority over the target, scope, timing, payment, and responsibility. Availability, including for time-sensitive cases, is confirmed case by case.
 
@@ -14,7 +14,7 @@ This order is an editorial hypothesis about commercial clarity, not a measured r
 
 1. **[Microsoft Power Platform](https://github.com/microsoft/terraform-provider-power-platform/pull/1254) — success must match the requested remote state.** An HTTP 409 could leave the requested setting unchanged while the provider reported success. The merged repair checks the remote state, retries within the existing bound, and reports non-convergence.
 2. **[BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679) — preserve Lightning payment evidence.** When a lookup returns no result for a payout with a saved payment proof, the merged repair keeps the payout in progress and retains its payment hash for a later check. This does not claim a real payment was made or guarantee settlement.
-3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685) — fail cleanly on recursive seed-source initialization.** The scoped repair addresses stack exhaustion and was [committed by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). It is **maintainer-adopted**, not one of the 49 direct PR merges. [Repair evidence and consultation scope](https://shin4141.github.io/critical-repair/openssl/).
+3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685) — fail cleanly on recursive seed-source initialization.** The scoped repair addresses stack exhaustion and was [committed by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). It is the **maintainer-integrated** repair included in the 49 accepted upstream repairs, separate from the 48 GitHub-recorded merged PRs. [Repair evidence and consultation scope](https://shin4141.github.io/critical-repair/openssl/).
 4. **[NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator/pull/3028) — detect workloads during driver upgrades.** The merged repair includes GPU and MIG resources declared by native sidecars in the GPU-pod decision, while preserving ordinary init-container behavior.
 5. **[Vercel Workflow](https://github.com/vercel/workflow/pull/3575) — keep step state and replay history together.** The merged repair commits step creation and its event atomically, while still allowing old partial-write orphans to be drained.
 
@@ -22,7 +22,7 @@ This order is an editorial hypothesis about commercial clarity, not a measured r
 
 ## More public upstream evidence
 
-The links below document accepted public contributions. Organization names identify upstream repositories, not employment, clients, or endorsement. The OpenSSL adoption badge is separate from the direct merge count.
+The links below document accepted public contributions. Organization names identify upstream repositories, not employment, clients, or endorsement. OpenSSL is maintainer-integrated and counted separately from the 48 GitHub-recorded merged PRs.
 
 <p><a id="organization-proof-wall"></a><a id="merged-upstream"></a>
 <a href="https://github.com/apple/swift-openapi-generator/pull/939"><img src="./assets/org-apple.svg" width="134" alt="Apple — Swift OpenAPI Generator. MERGED PR #939 in apple/swift-openapi-generator."></a>
@@ -45,13 +45,13 @@ The links below document accepted public contributions. Organization names ident
 <a href="https://github.com/UniversalRobots/Universal_Robots_Client_Library/pull/588"><img src="./assets/org-universal-robots.svg" width="134" alt="Universal Robots — Universal Robots Client Library. MERGED PR #588 in UniversalRobots/Universal_Robots_Client_Library."></a>
 </p>
 
-<p><a id="openssl-adoption-beyond-a-direct-pr-merge"></a><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER ADOPTED; commit aeeca5a. Excluded from the 49 direct merges."></a></p>
+<p><a id="openssl-adoption-beyond-a-direct-pr-merge"></a><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER INTEGRATED; commit aeeca5a. Counted as one accepted upstream repair, separate from the 48 GitHub-recorded merged PRs."></a></p>
 
-OpenSSL: maintainer-committed adoption, separate from the direct merge count.
+OpenSSL: maintainer-integrated into `master`; counted as one accepted upstream repair, separate from the 48 GitHub-recorded merged PRs.
 
 I repair software boundary failures where systems report the wrong state, retain the wrong authority, or cannot recover cleanly after failure.
 
-**[49 direct upstream merges across 43 independent public repositories](MERGE_PORTFOLIO.md)**
+**[49 publicly verifiable upstream accepted repairs across 43 public repositories](MERGE_PORTFOLIO.md)**
 
 ## Independent DeFi investigation evidence
 

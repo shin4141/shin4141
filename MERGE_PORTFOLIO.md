@@ -1,27 +1,36 @@
 # Verified Merge Portfolio
 
-This is the canonical detailed ledger for Shin's 49 direct upstream merges across 43 independent public repositories.
+This is the canonical detailed ledger for Shin's 49 currently publicly verifiable upstream accepted repairs across 43 public repositories.
 
-This ledger covers direct upstream PR merges only. OpenSSL #32685 remains `Closed`; its maintainer-committed adoption in `master` and same-repair OpenSSL 4.1 cherry-pick are tracked separately in the [profile README](README.md#openssl-adoption-beyond-a-direct-pr-merge) and are not included in or added twice to the 49-merge count.
+The current 49/43 total consists of 48 GitHub-recorded merged PRs across 42 repositories, plus [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685), whose repair was integrated into `master` by maintainers in one additional repository. The OpenSSL repair is counted once as an accepted upstream repair; it is not a GitHub-recorded merged PR. The same repair was later cherry-picked for OpenSSL 4.1.
 
 Verified against GitHub `author:shin4141 is:merged` on 2026-10-16 JST, excluding Shin-owned repositories. Forward-only update on 2026-10-22 JST: the fresh `merged:>=2026-10-16` search found [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679), merged on 2026-10-19 UTC into a previously uncounted upstream repository. This adds one direct merge and one repository; the earlier 46/40 ledger is preserved. Each direct contribution is counted once; multiple PRs in the same upstream repository share one repository count. Forward-only update on 2026-10-25 JST: [Faker #4145](https://github.com/faker-js/faker/pull/4145), merged on 2026-10-24 UTC, adds one direct contribution in the previously uncounted `faker-js/faker` repository, bringing the ledger to 48/42.
 
-Forward-only update on 2026-11-28 JST: [Apache Jena #4314](https://github.com/apache/jena/pull/4314), merged on 2026-10-31 17:29:52 UTC as commit `141922c9502b93b4dfacf27aedd22756e24f1a3f`, adds one direct contribution in the previously uncounted `apache/jena` repository, bringing the current ledger to 49/43. [Apache Jena 6.3.0 CHANGES](https://github.com/apache/jena/blob/main/CHANGES.txt#L67-L69) credits `@shin4141`; the release is dated 2026-11-22. Release inclusion is evidence of retention, not another merge.
+Forward-only update on 2026-11-28 JST: [Apache Jena #4314](https://github.com/apache/jena/pull/4314), merged on 2026-10-31 17:29:52 UTC as commit `141922c9502b93b4dfacf27aedd22756e24f1a3f`, added one direct contribution in the previously uncounted `apache/jena` repository. [Apache Jena 6.3.0 CHANGES](https://github.com/apache/jena/blob/main/CHANGES.txt#L67-L69) credits `@shin4141`; the release is dated 2026-11-22. Release inclusion is evidence of retention, not another merge.
+
+Forward-only update on 2026-12-02 JST: the previously counted `rictaworks/questboard` repository and PR #151 are no longer publicly available, so that historical record is excluded from the current publicly re-verifiable totals. The current public GitHub total is 48 merged PRs across 42 repositories; adding the independently public OpenSSL maintainer-integrated repair yields 49 accepted upstream repairs across 43 public repositories.
 
 These are public OSS contributions, not client engagements or evidence of paid commercial conversion.
+
+## Maintainer-integrated repair counted in the current 49/43 total
+
+- [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685) — recursive RAND seed-source construction was changed from stack exhaustion to a clean failure path. Maintainers integrated the repair into `master` as [commit `aeeca5a9`](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78); the same repair was later cherry-picked for OpenSSL 4.1. This counts as one accepted upstream repair in one additional repository, separate from the 48 GitHub-recorded merged PRs.
+
+## Historical record excluded from current totals
+
+- Questboard #151 in `rictaworks/questboard` was previously recorded in this ledger as merged. The repository and PR are no longer publicly available as of 2026-12-02, so this historical record is not included in the current publicly re-verifiable 49/43 total.
 
 [← Back to the profile README](README.md)
 
 ## Boundary coverage
 
-![STATE / TRANSITION ×9](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-9-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×11](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-11-cf222e?style=flat-square&labelColor=cf222e)
+![STATE / TRANSITION ×8](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-8-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×11](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-11-cf222e?style=flat-square&labelColor=cf222e)
 
-## STATE / TRANSITION ×9
+## STATE / TRANSITION ×8
 
 - [NVIDIA / GPU Operator #3028](https://github.com/NVIDIA/gpu-operator/pull/3028) — GPU-pod selection during driver upgrades includes GPU and MIG limits/requests in native sidecars (`initContainers` with `restartPolicy: Always`), preserving the phase gate, ordinary-container checks, DRA fallback, and regular init-container behavior → **MERGED**
 - [Microsoft / terraform-provider-power-platform #1254](https://github.com/microsoft/terraform-provider-power-platform/pull/1254) — HTTP 409 is accepted as idempotent success only after the requested remote state is observed; otherwise the existing bounded retry continues and unresolved convergence returns an error → **MERGED**
 - [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679) — a missing Lightning payment lookup result leaves a payout with saved proof in progress and retains its payment hash for a later check; confirmed Failed and Complete outcomes, exceptions, and no-proof cases retain their existing behavior → **MERGED** on 2026-10-19 UTC. No real payment was made in the local verification.
-- [Questboard #151](https://github.com/rictaworks/questboard/pull/151) — existing-member invite state and truthful role visibility → **MERGED**
 - [Weftmap #175](https://github.com/DataDave-Dev/weftmap/pull/175) — stale graph and error invalidation across workspace context changes → **MERGED**
 - [makoto2 #56](https://github.com/pooza/makoto2/pull/56) — process-state truth / permission handling; maintainer reproduced the failure and re-verified the repair with real `EACCES` → **MERGED**
 - [Codesema #32](https://github.com/getCodesema/codesema-cli/pull/32) — renamed and copied preview entries retain the destination path used for later status and diff lookup → **MERGED**
