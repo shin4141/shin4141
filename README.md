@@ -1,26 +1,25 @@
-<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 49 publicly verifiable upstream accepted repairs across 43 public repositories." width="1200"></picture></a></p>
-
 # I fix critical software failures before they become costly incidents.
 
-False success, payment-state inconsistencies, authorization boundaries, workflow replay, and recovery failures. I reproduce a bounded failure, make a focused repair, and verify the result with regression tests.
+I’m an independent researcher and developer working on AI agent safety. I investigate failures in authorization, payment state, workflow replay, and recovery, and contribute fixes to the projects involved.
 
-**Public evidence:** [49 publicly verifiable upstream accepted repairs across 43 public repositories](MERGE_PORTFOLIO.md): 48 GitHub-recorded merged PRs across 42 repositories, plus one OpenSSL repair integrated into `master` by maintainers in a 43rd repository. These OSS results are not client engagements or measured avoided incidents.
+- **Time Machine for CEOs** helps people check whether a decision can wait until their next meeting. [Listed in the Claude Connectors Directory](https://claude.ai/directory/connectors/decision-window) as a Community connector. OpenAI approved the ChatGPT plugin (v0.1.7) for publication. v0.1.8 is in review. Access is by invitation.
+- [Orchard Hook](https://github.com/shin4141/orchard-agent-guardian/blob/main/hook/README.md) checks Codex shell commands and file edits against the user's request before they run.
+
+**Public evidence.** [48 merged pull requests across 42 public upstream repositories](MERGE_PORTFOLIO.md). OpenSSL maintainers also [integrated my fix into `master`](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78), bringing the total to 49 accepted repairs across 43 repositories.
 
 **Focused paid investigations and repairs:** [Email the issue link or a minimal, non-sensitive reproduction](mailto:siriusa.paper@gmail.com). Please do not send credentials, confidential logs, or customer data in an initial inquiry. Before work starts, we agree on requester identity, authority over the target, scope, timing, payment, and responsibility. Availability, including for time-sensitive cases, is confirmed case by case.
 
-## Five repairs that show the work
+## Three upstream repairs
 
-This order is an editorial hypothesis about commercial clarity, not a measured ranking of expected contract value.
-
-1. **[Microsoft Power Platform](https://github.com/microsoft/terraform-provider-power-platform/pull/1254) — success must match the requested remote state.** An HTTP 409 could leave the requested setting unchanged while the provider reported success. The merged repair checks the remote state, retries within the existing bound, and reports non-convergence.
-2. **[BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679) — preserve Lightning payment evidence.** When a lookup returns no result for a payout with a saved payment proof, the merged repair keeps the payout in progress and retains its payment hash for a later check. This does not claim a real payment was made or guarantee settlement.
-3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685) — fail cleanly on recursive seed-source initialization.** The scoped repair addresses stack exhaustion and was [committed by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). It is the **maintainer-integrated** repair included in the 49 accepted upstream repairs, separate from the 48 GitHub-recorded merged PRs. [Repair evidence and consultation scope](https://shin4141.github.io/critical-repair/openssl/).
-4. **[NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator/pull/3028) — detect workloads during driver upgrades.** The merged repair includes GPU and MIG resources declared by native sidecars in the GPU-pod decision, while preserving ordinary init-container behavior.
-5. **[Vercel Workflow](https://github.com/vercel/workflow/pull/3575) — keep step state and replay history together.** The merged repair commits step creation and its event atomically, while still allowing old partial-write orphans to be drained.
+1. **[Microsoft Power Platform](https://github.com/microsoft/terraform-provider-power-platform/pull/1254)** — After an HTTP 409, the Terraform provider could report success even though the setting had not changed. The fix checks the remote state before reporting success.
+2. **[BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679)** — When a lookup returned no payment, a payout could lose its saved Lightning payment hash. The fix preserves the hash and keeps the payout in progress for a later check.
+3. **[OpenSSL](https://github.com/openssl/openssl/pull/32685)** — Recursive seed-source initialization could exhaust the stack. The [fix integrated by maintainers](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78) detects recursion and returns an error.
 
 [More failure-path examples](https://shin4141.github.io/critical-repair/state-recovery/) · [How a focused engagement works ↓](#critical-repair-consulting) · [Full merge portfolio](MERGE_PORTFOLIO.md)
 
 ## More public upstream evidence
+
+<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Software boundary repair. 49 publicly verifiable upstream accepted repairs across 43 public repositories." width="1200"></picture></a></p>
 
 The links below document accepted public contributions. Organization names identify upstream repositories, not employment, clients, or endorsement. OpenSSL is maintainer-integrated and counted separately from the 48 GitHub-recorded merged PRs.
 
