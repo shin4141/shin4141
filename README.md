@@ -9,7 +9,7 @@ I’m an independent researcher and developer in Japan. I build tools that check
 ## Upstream repairs
 
 <a id="organization-proof-wall"></a><a id="merged-upstream"></a><a id="proof-wall"></a><a id="selected-upstream-repairs"></a>
-<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="48 merged pull requests across 42 public upstream repositories. View the repair portfolio." width="840"></picture></a></p>
+<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="https://github.com/shin4141/shin4141/raw/7101b9a0a694d12f0899495f7c0a6902870647ae/assets/hero-mobile.svg"><img src="https://github.com/shin4141/shin4141/raw/7101b9a0a694d12f0899495f7c0a6902870647ae/assets/hero.svg" alt="48 merged pull requests across 42 public upstream repositories. View the repair portfolio." width="840"></picture></a></p>
 
 - [Microsoft Power Platform](https://github.com/microsoft/terraform-provider-power-platform/pull/1254) now checks that a setting actually changed before reporting success after an HTTP 409.
 - [BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679) now keeps the Lightning payment hash when a payout lookup returns no result, so the payout can be checked again.
