@@ -1,30 +1,30 @@
 # Verified Merge Portfolio
 
-This is the canonical detailed ledger for Shin's 49 currently publicly verifiable upstream accepted repairs across 43 public repositories.
+This is the canonical detailed ledger for Shin's 50 currently publicly verifiable upstream accepted repairs across 44 public repositories.
 
-The current 49/43 total consists of 48 GitHub-recorded merged PRs across 42 repositories, plus [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685), whose repair was integrated into `master` by maintainers in one additional repository. The OpenSSL repair is counted once as an accepted upstream repair; it is not a GitHub-recorded merged PR. The same repair was later cherry-picked for OpenSSL 4.1.
+The current 50/44 total consists of 49 GitHub-recorded merged PRs across 43 repositories, plus [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685), whose repair was integrated into `master` by maintainers in one additional repository. The OpenSSL repair is counted once as an accepted upstream repair; it is not a GitHub-recorded merged PR. The same repair was later cherry-picked for OpenSSL 4.1.
 
-Verified against GitHub `author:shin4141 is:merged` on 2026-10-16 JST, excluding Shin-owned repositories. Forward-only update on 2026-10-22 JST: the fresh `merged:>=2026-10-16` search found [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679), merged on 2026-10-19 UTC into a previously uncounted upstream repository. This adds one direct merge and one repository; the earlier 46/40 ledger is preserved. Each direct contribution is counted once; multiple PRs in the same upstream repository share one repository count. Forward-only update on 2026-10-25 JST: [Faker #4145](https://github.com/faker-js/faker/pull/4145), merged on 2026-10-24 UTC, adds one direct contribution in the previously uncounted `faker-js/faker` repository, bringing the ledger to 48/42.
+Verified against GitHub `author:shin4141 is:merged` on 2026-10-16 JST, excluding Shin-owned repositories. Forward-only update on 2026-10-22 JST: the fresh `merged:>=2026-10-16` search found [BTCPay Server #7679](https://github.com/btcpayserver/btcpayserver/pull/7679), merged on 2026-10-19 UTC into a previously uncounted upstream repository. This adds one direct merge and one repository; the earlier 46/40 ledger is preserved. Each direct contribution is counted once; multiple PRs in the same upstream repository share one repository count. Forward-only update on 2026-10-25 JST: [Faker #4145](https://github.com/faker-js/faker/pull/4145), merged on 2026-10-24 UTC, adds one direct contribution in the previously uncounted `faker-js/faker` repository.
 
 Forward-only update on 2026-11-28 JST: [Apache Jena #4314](https://github.com/apache/jena/pull/4314), merged on 2026-10-31 17:29:52 UTC as commit `141922c9502b93b4dfacf27aedd22756e24f1a3f`, added one direct contribution in the previously uncounted `apache/jena` repository. [Apache Jena 6.3.0 CHANGES](https://github.com/apache/jena/blob/main/CHANGES.txt#L67-L69) credits `@shin4141`; the release is dated 2026-11-22. Release inclusion is evidence of retention, not another merge.
 
-Forward-only update on 2026-12-02 JST: the previously counted `rictaworks/questboard` repository and PR #151 are no longer publicly available, so that historical record is excluded from the current publicly re-verifiable totals. The current public GitHub total is 48 merged PRs across 42 repositories; adding the independently public OpenSSL maintainer-integrated repair yields 49 accepted upstream repairs across 43 public repositories.
+Forward-only update on 2026-12-02 JST: the previously counted `rictaworks/questboard` repository and PR #151 are no longer publicly available, so that historical record is excluded from the current publicly re-verifiable totals.
 
 These are public OSS contributions, not client engagements or evidence of paid commercial conversion.
 
-## Maintainer-integrated repair counted in the current 49/43 total
+## Maintainer-integrated repair counted in the current 50/44 total
 
-- [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685) — recursive RAND seed-source construction was changed from stack exhaustion to a clean failure path. Maintainers integrated the repair into `master` as [commit `aeeca5a9`](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78); the same repair was later cherry-picked for OpenSSL 4.1. This counts as one accepted upstream repair in one additional repository, separate from the 48 GitHub-recorded merged PRs.
+- [OpenSSL #32685](https://github.com/openssl/openssl/pull/32685) — recursive RAND seed-source construction was changed from stack exhaustion to a clean failure path. Maintainers integrated the repair into `master` as [commit `aeeca5a9`](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78); the same repair was later cherry-picked for OpenSSL 4.1. This counts as one accepted upstream repair in one additional repository, separate from the 49 GitHub-recorded merged PRs.
 
 ## Historical record excluded from current totals
 
-- Questboard #151 in `rictaworks/questboard` was previously recorded in this ledger as merged. The repository and PR are no longer publicly available as of 2026-12-02, so this historical record is not included in the current publicly re-verifiable 49/43 total.
+- Questboard #151 in `rictaworks/questboard` was previously recorded in this ledger as merged. The repository and PR are no longer publicly available as of 2026-12-02, so this historical record is not included in the current publicly re-verifiable 50/44 total.
 
 [← Back to the profile README](README.md)
 
 ## Boundary coverage
 
-![STATE / TRANSITION ×8](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-8-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×11](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-11-cf222e?style=flat-square&labelColor=cf222e)
+![STATE / TRANSITION ×8](https://img.shields.io/badge/STATE%20%2F%20TRANSITION-8-1f6feb?style=flat-square&labelColor=1f6feb) ![DATA / CONTEXT ×8](https://img.shields.io/badge/DATA%20%2F%20CONTEXT-8-8250df?style=flat-square&labelColor=8250df) ![CONFIG / POLICY ×11](https://img.shields.io/badge/CONFIG%20%2F%20POLICY-11-9a6700?style=flat-square&labelColor=9a6700) ![RETRY / RECOVERY ×6](https://img.shields.io/badge/RETRY%20%2F%20RECOVERY-6-1a7f37?style=flat-square&labelColor=1a7f37) ![INSTALL / COMPLETION ×3](https://img.shields.io/badge/INSTALL%20%2F%20COMPLETION-3-bc4c00?style=flat-square&labelColor=bc4c00) ![TRANSPORT / PARTIAL PROGRESS ×1](https://img.shields.io/badge/TRANSPORT%20%2F%20PARTIAL%20PROGRESS-1-0e7490?style=flat-square&labelColor=0e7490) ![NUMERIC / REPRESENTATION ×12](https://img.shields.io/badge/NUMERIC%20%2F%20REPRESENTATION-12-cf222e?style=flat-square&labelColor=cf222e)
 
 ## STATE / TRANSITION ×8
 
@@ -89,8 +89,9 @@ These are public OSS contributions, not client engagements or evidence of paid c
 
 - [Wingfoil #839](https://github.com/wingfoil-io/wingfoil/pull/839) — partial non-blocking FIX/TCP writes; maintainer confirmed the diagnosis and repair before merge → **MERGED**
 
-## NUMERIC / REPRESENTATION ×11
+## NUMERIC / REPRESENTATION ×12
 
+- [NASA JPL — Explorer-1 design system. MERGED PR #892 in nasa-jpl/explorer-1.](https://github.com/nasa-jpl/explorer-1/pull/892) `BlockInlineImage: prevent text overlap` was merged on 2026-12-11 JST in [commit `401c8a1`](https://github.com/nasa-jpl/explorer-1/commit/401c8a14078018ac42325af2f7326989587f3c40).
 - [Faker / faker-js #4145](https://github.com/faker-js/faker/pull/4145) — floor the scaled distributor result before adding the integer lower bound so generation does not round past the inclusive upper bound; `number.float()` with `multipleOf` shares this integer path → **MERGED** on 2026-10-24 UTC.
 - [Apache Jena #4314](https://github.com/apache/jena/pull/4314) — SPARQL string ordering compares Unicode code points rather than UTF-16 code units, correcting comparison and sort order for supplementary-plane characters → **MERGED** on 2026-10-31 UTC. Credited to `@shin4141` in [Apache Jena 6.3.0 CHANGES](https://github.com/apache/jena/blob/main/CHANGES.txt#L67-L69), released 2026-11-22.
 
@@ -107,6 +108,6 @@ These are public OSS contributions, not client engagements or evidence of paid c
 
 ## UPSTREAM IMPACT / MAINTAINER-ADOPTED RESOLUTION ×1
 
-- [Universal Robots / Universal_Robots_ROS2_Driver #838](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/issues/838) — reproduced the startup hang on current `main`, scoped and implemented [PR #1951](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/pull/1951), and established the retry → SIGINT regression condition. The maintainer later chose an alternative signal-handling implementation in [PR #2006](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/pull/2006), then asked Shin to independently validate it. Shin confirmed at fixed HEAD `3d077c0a69c8406bfc6797c961e0321e6285a3cd` that `urscript_interface` exited 0 in 0.214 s and the dashboard PrimaryClient path exited 0 in 0.232 s after SIGINT, with no further retry; genuine startup failure still exited 1, while the same base continued retrying. PR #2006 was then **MERGED** and #838 **CLOSED**. This is tracked as upstream impact, not added to the 46 direct-merge count.
+- [Universal Robots / Universal_Robots_ROS2_Driver #838](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/issues/838) — reproduced the startup hang on current `main`, scoped and implemented [PR #1951](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/pull/1951), and established the retry → SIGINT regression condition. The maintainer later chose an alternative signal-handling implementation in [PR #2006](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/pull/2006), then asked Shin to independently validate it. Shin confirmed at fixed HEAD `3d077c0a69c8406bfc6797c961e0321e6285a3cd` that `urscript_interface` exited 0 in 0.214 s and the dashboard PrimaryClient path exited 0 in 0.232 s after SIGINT, with no further retry; genuine startup failure still exited 1, while the same base continued retrying. PR #2006 was then **MERGED** and #838 **CLOSED**. This is tracked separately as upstream impact.
 
   Follow-up to that historical silent-welcome observation: [Client Library #588](https://github.com/UniversalRobots/Universal_Robots_Client_Library/pull/588) is now a separately counted direct merge. The combined Driver shutdown path still requires [Driver #2013](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/pull/2013); the library adoption alone does not establish resolution of that path. The earlier #2006 adoption remains excluded from the direct count.

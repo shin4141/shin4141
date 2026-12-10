@@ -9,7 +9,7 @@ I’m an independent researcher and developer in Japan. I build tools that check
 ## Upstream repairs
 
 <a id="organization-proof-wall"></a><a id="merged-upstream"></a><a id="proof-wall"></a><a id="selected-upstream-repairs"></a>
-<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="https://github.com/shin4141/shin4141/raw/7101b9a0a694d12f0899495f7c0a6902870647ae/assets/hero-mobile.svg"><img src="https://github.com/shin4141/shin4141/raw/7101b9a0a694d12f0899495f7c0a6902870647ae/assets/hero.svg" alt="48 merged pull requests across 42 public upstream repositories. View the repair portfolio." width="840"></picture></a></p>
+<p><a href="MERGE_PORTFOLIO.md"><picture><source media="(max-width: 600px)" srcset="https://github.com/shin4141/shin4141/raw/69202594fa6909f451de4206d43c6a03c7c3f8b7/assets/hero-mobile.svg"><img src="https://github.com/shin4141/shin4141/raw/69202594fa6909f451de4206d43c6a03c7c3f8b7/assets/hero.svg" alt="49 merged pull requests across 43 public upstream repositories. View the repair portfolio." width="840"></picture></a></p>
 
 <p>
 <a href="https://github.com/apple/swift-openapi-generator/pull/939"><img src="./assets/org-apple.svg" width="134" alt="Apple — Swift OpenAPI Generator. MERGED PR #939 in apple/swift-openapi-generator."></a>
@@ -17,7 +17,7 @@ I’m an independent researcher and developer in Japan. I build tools that check
 <a href="https://github.com/btcpayserver/btcpayserver/pull/7679"><img src="./assets/org-btcpay.svg" width="134" alt="BTCPay Server — Lightning payout proof. MERGED PR #7679 in btcpayserver/btcpayserver."></a>
 <a href="https://github.com/NVIDIA/gpu-operator/pull/3028"><img src="./assets/org-nvidia.svg" width="134" alt="NVIDIA — GPU Operator. MERGED PR #3028 in NVIDIA/gpu-operator."></a>
 <a href="https://github.com/aws/aws-durable-execution-sdk-js/pull/982"><img src="./assets/org-aws.svg" width="134" alt="Amazon Web Services (AWS) — AWS Durable Execution SDK for JavaScript. MERGED PR #982 in aws/aws-durable-execution-sdk-js."></a>
-<a href="https://github.com/esa/pagmo2/pull/634"><img src="./assets/org-esa.svg" width="134" alt="European Space Agency (ESA) — pagmo2 scientific optimization. MERGED PR #634 in esa/pagmo2."></a>
+<a href="https://github.com/nasa-jpl/explorer-1/pull/892"><img src="./assets/org-nasa-jpl.svg" width="134" alt="NASA JPL — Explorer-1 design system. MERGED PR #892 in nasa-jpl/explorer-1."></a>
 <a href="https://github.com/toyota-connected/emb_cli/pull/240"><img src="./assets/org-toyota.svg" width="134" alt="Toyota Connected — emb_cli embedded Linux tooling. MERGED PR #240 in toyota-connected/emb_cli."></a>
 <a href="https://github.com/sony/nmos-cpp/pull/520"><img src="./assets/org-sony.svg" width="134" alt="Sony — nmos-cpp media networking. MERGED PR #520 in sony/nmos-cpp."></a>
 <a href="https://github.com/mercedes-benz/odxtools/pull/532"><img src="./assets/org-mercedes.svg" width="134" alt="Mercedes-Benz — odxtools automotive diagnostics. MERGED PR #532 in mercedes-benz/odxtools."></a>
@@ -36,9 +36,9 @@ I’m an independent researcher and developer in Japan. I build tools that check
 - [BTCPay Server](https://github.com/btcpayserver/btcpayserver/pull/7679) now keeps the Lightning payment hash when a payout lookup returns no result, so the payout can be checked again.
 
 <a id="openssl-adoption-beyond-a-direct-pr-merge"></a>
-<p><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER INTEGRATED; commit aeeca5a. Counted as one accepted upstream repair, separate from the 48 GitHub-recorded merged PRs."></a></p>
+<p><a href="https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78"><img src="./assets/org-openssl-adopted.svg" width="144" alt="OpenSSL — MAINTAINER INTEGRATED; commit aeeca5a. Counted as one accepted upstream repair, separate from the 49 GitHub-recorded merged PRs."></a></p>
 
-OpenSSL maintainers separately [integrated my fix for recursive initialization](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). Including that fix brings the total to [49 accepted repairs across 43 repositories](MERGE_PORTFOLIO.md).
+OpenSSL maintainers separately [integrated my fix for recursive initialization](https://github.com/openssl/openssl/commit/aeeca5a9e07166183fe323f336c9177a9b524c78). Including that fix brings the total to [50 accepted repairs across 44 repositories](MERGE_PORTFOLIO.md).
 
 <a id="critical-repair-consulting"></a>
 
