@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-labelledby="title desc">
-  <title id="title">48 merged pull requests across 42 public upstream repositories</title>
+  <title id="title">49 merged pull requests across 43 public upstream repositories</title>
   <desc id="desc">Shin’s contributions merged on GitHub. The separately integrated OpenSSL fix is documented below the image.</desc>
   <rect x="0.5" y="0.5" width="359" height="95" rx="10" fill="#0e2030" stroke="#294257"/>
   <path d="M170 14v68" stroke="#385064"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <g font-size="41" font-weight="700">
-      <text x="14" y="45" fill="#67e7ba">48</text>
-      <text x="185" y="45" fill="#efd084">42</text>
+      <text x="14" y="45" fill="#67e7ba">49</text>
+      <text x="185" y="45" fill="#efd084">43</text>
     </g>
     <g font-size="17" fill="#f1f6fa">
       <text x="15" y="68">Merged pull</text>
