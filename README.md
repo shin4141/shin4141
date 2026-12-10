@@ -4,7 +4,7 @@ I’m an independent researcher and developer in Japan. I build tools that check
 
 **[Orchard Hook](https://github.com/shin4141/orchard-agent-guardian/blob/main/hook/README.md)** checks a Codex shell command or file edit against the user’s request just before it runs.
 
-- **Time Machine for CEOs** helps people check whether a decision can wait until their next meeting. Available as a [Claude connector](https://claude.ai/directory/connectors/decision-window) and a [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a99101ae9688191b5e6670488bcd6c9). Access is by invitation.
+- **Time Machine for CEOs** helps people check whether a decision can wait until their next meeting. Available as a [Claude connector](https://claude.ai/directory/connectors/decision-window) and a [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a99101ae9688191b5e6670488bcd6c9). [Watch the 30-second film](https://impact-weighted-trajectory-o67.vercel.app/#film). Access is by invitation.
 
 ## Upstream repairs
 
